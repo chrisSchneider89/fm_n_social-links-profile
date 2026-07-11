@@ -36,12 +36,3 @@ I've learned to be more careful when coding. I learned from the mistakes I made 
 ### Continued development
 
 - learn more about responsive-design and grid
-
-### AI Collaboration
-
-I used ChatGPT to have it explain “box-sizing: border-box” to me.
-
-- What tools did you use ?
-  > ChatGPT
-- How did you use them ?
-  > brainstorming solutions
