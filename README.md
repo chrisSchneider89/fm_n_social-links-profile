@@ -1,6 +1,6 @@
-# Frontend Mentor - Recipe page solution
+# Frontend Mentor - Social links profile solution
 
-This is a solution to the [Recipe page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/recipe-page-KiTsR8QQKm). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
+This is a solution to the [Social links profile challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/social-links-profile-UG32l9m6dQ). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -15,7 +15,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
-- Live Site URL: [https://chrisschneider89.github.io/fm_n_recipe_page/]
+- Live Site URL: [https://chrisschneider89.github.io/fm_n_social-links-profile/]
 
 ## My process
 
@@ -27,7 +27,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 - CSS Grid and Flexbox
 - CSS rems, better for accessibility
 - CSS defines style-guide with :root pseudo-class
-- CSS fonts
+- CSS fonts, using google-webfonts-helper
 
 ### What I learned
 
