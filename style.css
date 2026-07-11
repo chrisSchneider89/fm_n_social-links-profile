@@ -1,0 +1,172 @@
+/* inter-regular - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../social-links-profile/assets/fonts/inter-v20-latin/inter-v20-latin-regular.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* inter-600 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/inter-v20-latin-600.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* inter-700 - latin */
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/inter-v20-latin-700.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+  --c-green: hsl(75, 94%, 57%);
+  --c-white: hsl(0, 0%, 100%);
+  --c-grey-700: hsl(0, 0%, 20%);
+  --c-grey-800: hsl(0, 0%, 12%);
+  --c-grey-900: hsl(0, 0%, 8%);
+  --ff-sans-serif: "Inter", Arial, Helvetica, sans-serif;
+  --color-background-body: var(--c-grey-900);
+  --color-background-card: var(--c-grey-800);
+  --color-background-button-hover: var(--c-green);
+  --color-button-hover: var(--c-grey-900);
+  --color-background-links: var(--c-grey-700);
+  --color-headline-primary: var(--c-white);
+  --color-headline-secondary: var(--c-green);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-background-body);
+  font-size: 0.875rem;
+  margin: 0;
+  font-family: var(--ff-sans-serif);
+}
+
+.main-container {
+  display: flex;
+  align-items: center;
+  align-content: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.card {
+  border-radius: 8px;
+  width: 475px;
+  height: auto;
+  padding: 30px;
+  background-color: var(--color-background-card);
+  color: var(--color-headline-primary);
+}
+
+.head-section {
+  display: grid;
+  place-items: center;
+
+  img {
+    max-width: 20%;
+    height: 50%;
+    border-radius: 50%;
+  }
+
+  h1 {
+    margin: 16px 0 2px 0;
+  }
+
+  h3 {
+    color: var(--color-headline-secondary);
+    margin: 8px 0 16px 0;
+  }
+
+  p {
+    margin: 25px 0 16px 0;
+  }
+
+    @media (width >= 23.4375rem) {
+      img{
+    max-width: 80%;
+    height: auto;
+  }
+
+}
+}
+
+.link-section {
+  display: grid;
+  place-items: center;
+
+  button {
+    /* 290px */
+    width: 18.125rem;
+    height: auto;
+    background-color: var(--color-background-links);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 15px 32px;
+    margin: 6px 2px;
+  }
+
+  a{
+    color: var(--color-headline-primary);
+    text-decoration: none;
+  }
+/* 375px */
+  @media (width <= 23.4375rem) {
+    button{
+    max-width: 100%;
+    height: auto;
+       background-color: var(--color-background-links);
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 15px 32px;
+    margin: 6px 2px;
+  }
+}
+}
+
+
+
+button:hover {
+  background-color: var(--color-background-button-hover);
+
+  a {
+    color: var(--color-button-hover);
+    font-weight: 700;
+  }
+
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
